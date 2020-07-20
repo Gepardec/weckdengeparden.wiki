@@ -2,7 +2,7 @@
 
 Du kommst bei der Challenge nicht weiter, weil irgendein kryptischer Fehler auftritt? Wir helfen dir gerne weiter.
 
-Bitte schreib uns ein Email an [karriere@gepardec.com](mailto:karriere@gepardec.com?subject=sup) und gib uns folgende Infos mit:
+Bitte schreib uns ein Email an [karriere@gepardec.com](mailto:karriere@gepardec.com?subject=sup:%20sprechender Titel) und gib uns folgende Infos mit:
 * Deine Tel.Nr. für Rückfragen
 * Technische Fehlermeldung 
 * Source-Code
