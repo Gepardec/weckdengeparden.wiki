@@ -1,6 +1,6 @@
 # Support
 
-Du kommt bei der Challenge nicht weiter, weil irgendein kryptischer Fehler auftritt? Wir helfen dir gerne weiter.
+Du kommst bei der Challenge nicht weiter, weil irgendein kryptischer Fehler auftritt? Wir helfen dir gerne weiter.
 
 Bitte schreib uns ein Email an [karriere@gepardec.com](mailto:karriere@gepardec.com?subject=weckdengeparden-support) und gib uns folgende Infos mit:
 * Deine Tel.Nr. für Rückfragen
