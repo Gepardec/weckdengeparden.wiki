@@ -5,7 +5,7 @@ Du kommst bei der Challenge nicht weiter, weil irgendein kryptischer Fehler auft
 Bitte schreib uns ein Email an [karriere@gepardec.com](mailto:karriere@gepardec.com?subject=wdg-sup-user#bitte-um-sprechenden-titel)  und gib uns folgende Infos mit:
 * Deine Tel.Nr. für Rückfragen
 * Technische Fehlermeldung 
-* Source-Code
+* JSON Request
 
 
 Lg, Michael
