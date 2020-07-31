@@ -9,3 +9,5 @@ Bitte schreib uns ein Email an [karriere@gepardec.com](mailto:karriere@gepardec.
 
 
 Lg, Michael
+
+Hinweis: In den Bürozeiten, Mo-Fr. 8-17 Uhr werden wir dir schnell antworten können.
